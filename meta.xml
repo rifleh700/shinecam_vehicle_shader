@@ -1,0 +1,10 @@
+<meta>
+
+	<info name="shinecam_vehicle_shader" version="1.0.0" author="matran/rifleh" type="script" />
+
+	<script src="svs_main_client.lua" type="client" />
+
+	<file src="env.tga"/>
+	<file src="shinecam.fx"/>
+
+</meta>
