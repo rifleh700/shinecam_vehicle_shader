@@ -29,5 +29,5 @@ local TEXTURES = {
 }
 
 for i, texture in ipairs(TEXTURES) do
-	engineApplyShaderToWorldTexture(VEHICLE_SHADER, texture, vehicle)
+	engineApplyShaderToWorldTexture(VEHICLE_SHADER, texture)
 end
